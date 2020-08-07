@@ -1,4 +1,4 @@
-
+````
 ## **What is this for?**
 This is a small toolkit for modders working on biomes. I designed it while working on a mod, and I thought it might be useful for people who like to design their own mods.
 On it's own, this mod does nothing. It consists of two new defs that give biome designers power over the minerals on their biomes.
@@ -14,32 +14,4 @@ The RockSetterDef is a harmony patch that overrides the worldgen and scans the b
 
 ## **How do I use it?**
 Two new defs are available in xml: 
-<Biome_ToolBagUda.TileSetterDef>
-		<defName>testTileSetter</defName>
-		<biomeDef>RockMoonBiome</biomeDef>
-		<Pairs> <!-- Use this to swap terrains -->
-			<li>
-				<targetDef>Sandstone_Rough</targetDef>
-				<swapDef>BiomesNEO_MoonstoneRock_Rough</swapDef>
-			</li>
-		</Pairs>
-		<thingPairs>  <!-- Use this to swap things* -->
-			<li>
-				<targetDef>Sandstone</targetDef>
-				<swapDef>BiomesNEO_MoonstoneRock</swapDef>
-			</li>
-		</thingPairs>				
-</<Biome_ToolBagUda.TileSetterDef>>
-
-*I advise that you only swap very similar things. Swapping out thingdefs is a risky procedure and it can have unforeseen consequences. Even similar objects can give problems. For example, swapping out chunk types may spawn hundreds of chunks on your map. Trying to swap things like pawns and items has never been tested. You have been warned.
-
-<Biome_ToolBagUda.RockSetterDef>
-<defName>testRockSetter</defName>
-	<RockDefNames> <!-- Set the minerals that are allowed to appear in this biome -->
-		<li>Sandstone</li>
-	</RockDefNames>
-	<BiomeDefNames>
-	<li>Desert</li> <!-- Set the biome that is being targetted -->
-	</BiomeDefNames>
-<onlyRocksInBiome>true</onlyRocksInBiome> <!-- If set to true then will prevent the minerals from being spawned in any other biome -->
-</Biome_ToolBagUda.RockSetterDef>
+Biome_ToolBagUda.TileSetterDef and Biome_ToolBagUda.RockSetterDef you can check out the mod for examples.
