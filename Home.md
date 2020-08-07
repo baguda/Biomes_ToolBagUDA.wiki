@@ -1,4 +1,3 @@
-````
 ## **What is this for?**
 This is a small toolkit for modders working on biomes. I designed it while working on a mod, and I thought it might be useful for people who like to design their own mods.
 On it's own, this mod does nothing. It consists of two new defs that give biome designers power over the minerals on their biomes.
